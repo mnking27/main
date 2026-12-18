@@ -15,4 +15,6 @@
 | 學員分享 | 23416217292099820139.html |
 
 - 照片：uploads/
-- 版型檔案：files/、weebly-assets/
+- 樣式：assets/style.css（簡約清新風，支援手機與電腦）
+- 網站網址：https://mnking27.github.io/main/
+- Weebly 原始排版版本保留在 Git 歷史的第一個 commit
