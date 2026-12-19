@@ -172,3 +172,4 @@ figure img{max-height:620px;width:auto}
   .ai-intro{padding:26px 20px}
   .gallery-4{grid-template-columns:repeat(2,1fr)}
 }
+.gallery-1.wide a{max-width:none}.gallery-1.wide img{aspect-ratio:16/9;object-fit:cover}
