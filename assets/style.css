@@ -86,7 +86,7 @@ figcaption{text-align:center;color:var(--muted);font-size:14px;margin-top:10px;l
 .lightbox button{position:absolute;top:10px;right:16px;font-size:40px;line-height:1;color:#fff;background:none;border:0;cursor:pointer}
 
 /* tablet & mobile */
-@media (max-width:960px){
+@media (max-width:1060px){
   .nav-btn{display:flex;width:44px;height:44px;align-items:center;justify-content:center;cursor:pointer;border-radius:10px}
   .nav-btn span,.nav-btn span::before,.nav-btn span::after{display:block;width:22px;height:2px;background:var(--ink);position:relative;content:"";transition:.25s}
   .nav-btn span::before{position:absolute;top:-7px}
@@ -173,3 +173,8 @@ figure img{max-height:620px;width:auto}
   .gallery-4{grid-template-columns:repeat(2,1fr)}
 }
 .gallery-1.wide a{max-width:none}.gallery-1.wide img{aspect-ratio:16/9;object-fit:cover}
+.site-nav a{padding:8px 9px}
+.site-nav a.ext{color:var(--accent-dark);font-weight:600}
+.site-nav{flex-wrap:nowrap}
+.site-nav a{font-size:14px;padding:7px 8px}
+@media (max-width:1180px) and (min-width:1061px){.site-nav a{padding:7px 6px;font-size:13.5px}.brand{font-size:17px}}
