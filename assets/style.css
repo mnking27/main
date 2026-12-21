@@ -197,3 +197,4 @@ figure img{max-height:620px;width:auto}
 .tags .tag-link:hover{background:var(--accent-dark);text-decoration:none}
 .footer-contact .small{font-size:13px;color:#9fb0b6}
 .intro-cta{margin:4px 0 18px !important}
+.videos .video{margin:0}
