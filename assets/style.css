@@ -193,3 +193,6 @@ figure img{max-height:620px;width:auto}
 .points{list-style:none;padding:0 !important;display:flex;flex-wrap:wrap;gap:8px;margin:0}
 .points li{background:var(--accent-soft);border-radius:999px;padding:4px 14px;font-size:15px}
 @media (max-width:640px){.feature-top{grid-template-columns:1fr}.feature-top .poster{max-width:320px;margin:0 auto}.gallery-8{grid-template-columns:repeat(2,1fr)}}
+.tags .tag-link{background:var(--accent);color:#fff;font-size:14px;padding:4px 14px;border-radius:999px;font-weight:600}
+.tags .tag-link:hover{background:var(--accent-dark);text-decoration:none}
+.footer-contact .small{font-size:13px;color:#9fb0b6}
