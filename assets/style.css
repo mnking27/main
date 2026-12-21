@@ -198,3 +198,4 @@ figure img{max-height:620px;width:auto}
 .footer-contact .small{font-size:13px;color:#9fb0b6}
 .intro-cta{margin:4px 0 18px !important}
 .videos .video{margin:0}
+@media (max-width:1060px) and (min-width:641px){.videos.cols-3{grid-template-columns:1fr 1fr}}
